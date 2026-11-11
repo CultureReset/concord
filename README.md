@@ -1,3 +1,14 @@
+> **CultureReset fork of [walmartlabs/concord](https://github.com/walmartlabs/concord).** Concord - workflow orchestration and continuous deployment management.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/walmartlabs/concord).
+>
+> The upstream README follows unchanged.
+
+---
+
 # Concord
 
 ![](https://img.shields.io/maven-central/v/com.walmartlabs.concord/parent.svg)
