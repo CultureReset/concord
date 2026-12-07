@@ -1,11 +1,22 @@
-> **CultureReset fork of [walmartlabs/concord](https://github.com/walmartlabs/concord).** Concord - workflow orchestration and continuous deployment management.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/walmartlabs/concord).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of [walmartlabs/concord](https://github.com/walmartlabs/concord). Concord - workflow orchestration and continuous deployment management.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **License:** see upstream; this fork does not change it.
+
+### What this fork changes
+
+Compared with upstream `master` (checked 2026-12-07), the default branch `master` has 1 CultureReset commit and is 40 upstream commits behind:
+
+- `897b636` (2026-11-11) "docs: add a clear README of what this repo is and how it works". This added an 11-line "CultureReset fork" banner at the top of `README.md`. No code, config or other files changed. This section replaces that banner.
+
+The default branch has **no code changes**. Everything below this section is upstream's code and README as of the last sync.
+
+**Last month (since 2026-11-07):** `897b636` 2026-11-11 docs: add a clear README of what this repo is and how it works.
+
+For updates and issues, use [upstream](https://github.com/walmartlabs/concord). The upstream README follows unchanged.
 
 ---
 
